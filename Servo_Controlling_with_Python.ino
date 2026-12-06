@@ -3,8 +3,8 @@
 #include <Servo.h>
 
 // ---------------- CONFIG ----------------
-const char* WIFI_SSID = "Robots";
-const char* WIFI_PASS = "12345678";
+const char* WIFI_SSID = "YOUR_WIFI_SSID";
+const char* WIFI_PASS = "YOUR_WIFI_PASSWORD";
 const uint16_t UDP_PORT = 4210;
 
 // Safe pins (avoid D3, D4, D8 - boot pins)
